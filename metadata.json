@@ -1,0 +1,7 @@
+{
+  "name": "Rosalinda Ice Cream",
+  "description": "An elegant and interactive website for Rosalinda, a premium artisanal ice cream shop. Features an AI-powered 'Scoop Matchmaker' and a beautifully designed menu.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
